@@ -1,0 +1,21 @@
+/* Estructura general */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor centrado */
+.contenedor-central {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Navbar ajuste */
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Imágenes generales */
+img {
+  border-radius: 5px;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="css/global.css">
+ <link rel="stylesheet" href="css/componentes.css">
+ <link rel="stylesheet" href="css/colores.css">
+<style>
+.contenedor-central { max-width: 1200px; margin:auto; }
+.imagen-hero { height: 400px; object-fit: cover; }
+.texto-destacado { color: darkgreen; font-weight: bold; }
+</style>
+
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">Luxury Cars</a>
+<ul class="navbar-nav flex-row">
+<li class="nav-item mx-2"><a class="nav-link" href="index.html">Inicio</a></li>
+<li class="nav-item mx-2"><a class="nav-link" href="servicios.html">Servicios</a></li>
+<li class="nav-item mx-2"><a class="nav-link" href="productos.html">Productos</a></li>
+<li class="nav-item mx-2"><a class="nav-link" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+
+<div class="container mt-4">
+<h1>Nuestros Autos</h1>
+<p class="texto-destacado">Modelos exclusivos disponibles.</p>
+
+<div id="carouselExample" class="carousel slide">
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="https://images.unsplash.com/photo-1519648023493-d82b5f8d7b8a" class="d-block w-100">
+</div>
+
+</div>
+<button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

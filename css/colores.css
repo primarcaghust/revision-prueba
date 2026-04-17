@@ -1,0 +1,23 @@
+/* Página inicio */
+.inicio .texto-destacado {
+  color: darkred;
+  font-weight: bold;
+}
+
+/* Página contacto */
+.contacto .texto-destacado {
+  color: darkred;
+  font-weight: bold;
+}
+
+/* Página productos */
+.productos .texto-destacado {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+/* Página servicios */
+.servicios .texto-destacado {
+  color: darkblue;
+  font-weight: bold;
+}

@@ -1,0 +1,26 @@
+/* HERO */
+.imagen-hero {
+  height: 400px;
+  object-fit: cover;
+}
+
+/* Cards */
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Formularios */
+.form-estilo {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Botones */
+.btn {
+  border-radius: 20px;
+}
